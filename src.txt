@@ -1,1 +1,2 @@
-
+https://raw.githubusercontent.com/ishalumi/proxy-node-collector/refs/heads/main/output/easy_proxy_asia.txt
+https://raw.githubusercontent.com/fifthidea/sub/refs/heads/main/sub/ir.txt
