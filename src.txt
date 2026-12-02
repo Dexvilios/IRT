@@ -5,4 +5,4 @@ https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/v2ray/C2
 https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/Mohimo
 https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/USA
 https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/ddns.yaml
-https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/hamrah.yaml
+
