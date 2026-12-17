@@ -5,3 +5,4 @@ https://raw.githubusercontent.com/morpheusadam/v2ray-config/refs/heads/main/subs
 https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/Mohimo
 https://raw.githubusercontent.com/abbasdvd3/clash/refs/heads/main/USA
 
+https://raw.githubusercontent.com/ishalumi/proxy-node-collector/refs/heads/main/output/easy_proxy_asia.txt
